@@ -5,7 +5,7 @@
 <report>
   <system name="权限系统" version="1.0.0"/>
   <db>
-    <dialect>org.beangle.commons.jdbc.dialect.OracleDialect
+    <dialect>org.beangle.data.jdbc.dialect.OracleDialect
     </dialect>
     <driver>oracle.jdbc.driver.OracleDriver</driver>
     <url>jdbc:oracle:thin:@localhost:1521:orcl</url>
@@ -48,4 +48,4 @@
 </report>
 ````
 
-运行java -jar beangle-db-report-0.0.1.jar report.xml 即可生成jekyll形式的数据库wiki
+运行java -jar beangle-data-report-4.0.2.jar report.xml 即可生成jekyll形式的数据库wiki
