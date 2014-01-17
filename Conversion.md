@@ -1,4 +1,4 @@
-使用beangle-db-conversion进行数据库转换，可以将数据、约束、索引、序列进行转换到目标数据库上。
+使用beangle-data-conversion进行数据库转换，可以将数据、约束、索引、序列进行转换到目标数据库上。
 例如按照如下的配置保存到sample.xml文件上，将oracle数据库中的数据转换到h2上。
 
 ````
@@ -34,4 +34,4 @@
 </conversion>
 ````
 
-然后使用javar -jar beangle-db-conversion-0.0.1.jar sample.xml即可
+然后使用java -cp lib/* org.beangle.data.conversion.ConvertReactor\$ sample.xml即可
