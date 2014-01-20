@@ -17,14 +17,6 @@
   </db>
   <pages>
     <page name="index" />
-    <page name="env" />
-    <page name="rules" />
-    <page name="sequences" />
-    <page name="tables" />
-    <page name="images" />
-    <page name="module" iterator="true"/>
-    <page name="single" />
-    <page name="mantain" />
   </pages>
 
   <modules>
@@ -47,4 +39,4 @@
   </modules>
 </report>
 ````
-运行java -cp lib/* org.beangle.data.report.Reporter\$ report.xml 即可生成jekyll形式的数据库wiki
+运行java -cp lib/* org.beangle.data.report.Reporter report.xml 即可生成jekyll形式的数据库wiki
