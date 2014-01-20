@@ -47,4 +47,4 @@
   </modules>
 </report>
 ````
-运行java -cp lib/* org.beangle.data.report.Reporter\$.class report.xml 即可生成jekyll形式的数据库wiki
+运行java -cp lib/* org.beangle.data.report.Reporter\$ report.xml 即可生成jekyll形式的数据库wiki
