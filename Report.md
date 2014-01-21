@@ -2,7 +2,7 @@
 思路如下，配置如下的report.xml
 ````
 <?xml version="1.0" encoding="utf-8"?>
-<report>
+<report title="数据库设计说明">
   <system name="权限系统" version="1.0.0"/>
   <db>
     <dialect>org.beangle.data.jdbc.dialect.OracleDialect
@@ -15,7 +15,7 @@
       <prop name="remarksReporting" value="true" />
     </props>
   </db>
-  <pages>
+  <pages template="singlehtml">
     <page name="index" />
   </pages>
 
